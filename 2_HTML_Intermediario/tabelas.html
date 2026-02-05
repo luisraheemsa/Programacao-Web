@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+</head>
+<body>
+
+    <h1>Tabelas</h1>
+
+    <!--
+        table -> tabela
+        tr -> table row
+        td -> table data (table cell)
+        th -> table header
+    
+    Este método de fazer tabelas é para fins educativos
+    usamos o CSS para confeccionar tabelas.
+    -->
+
+    <table border="1">
+        <tr>
+            <th>Produto</th>
+            <th>Quantidade</th>
+            <th>Preço</th>
+        </tr>
+        <tr>
+            <td>Notebook</td>
+            <td>1</td>
+            <td>R$2.000,00</td>
+        </tr>
+        <tr>
+            <td>Tablet</td>
+            <td>2</td>
+            <td>R$1.000,00</td>
+        </tr>
+    <!--
+        colspan -> extensão de coluna
+        rowspan -> extensão de linha
+    
+    -->
+        <tr>
+            <td rowspan="2">Desconto</td>
+            <td colspan="2">Cupom 1 - R$20,00</td>
+        </tr>
+        <tr>
+            <td colspan="2">Cupom 2 - R$20,00</td>
+        </tr>
+    </table>
+</body>
+</html>
