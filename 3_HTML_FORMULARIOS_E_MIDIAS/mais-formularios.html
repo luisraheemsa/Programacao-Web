@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mais sobre Formulários</title>
+</head>
+<body>
+
+    <h1>Mais sobre Formulários</h1>
+    <form action="" method="GET"></form>
+
+    <h2>Label</h2>
+
+    <!--
+        label -> legenda para item da  interface
+        for -> para
+    -->
+    <!--O exemplo de label em "Nome:" não é o recomendado-->
+    <label>
+        Nome:
+        <input type="text" name="nome">
+    </label>
+    <!--O exemplo de label para "Email:" é o recomendado-->
+    <label for="email">Email:</label> <!--for referente o "id" e não "name"-->
+    <input type="text" name="email" id="email">
+
+</body>
+</html>
